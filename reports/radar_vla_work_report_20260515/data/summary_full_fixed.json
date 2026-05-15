@@ -1,0 +1,62 @@
+{
+  "output_dir": "/home/huayiming/data/radarvla/eval/ablation_full_injection_fixed/val",
+  "model_name": "ablation_full_injection_fixed",
+  "init_json": "/home/huayiming/Workspace/lab_codex/Radar_VLA_Simulation/dataset_sim/random_init_positions_checked.json",
+  "split": "val",
+  "num_tasks": 4,
+  "split_records": 34,
+  "total_episodes": 136,
+  "total_success": 103,
+  "total_failure": 33,
+  "success_rate": 0.7573529411764706,
+  "per_task": {
+    "pick_up_box_contained_objects_inside_green_baseball": {
+      "total": 34,
+      "success": 27,
+      "failure": 7,
+      "success_rate": 0.7941176470588235
+    },
+    "pick_up_box_contained_objects_inside_green_gelatin_box": {
+      "total": 34,
+      "success": 24,
+      "failure": 10,
+      "success_rate": 0.7058823529411765
+    },
+    "pick_up_box_contained_objects_inside_white_baseball": {
+      "total": 34,
+      "success": 27,
+      "failure": 7,
+      "success_rate": 0.7941176470588235
+    },
+    "pick_up_box_contained_objects_inside_white_gelatin_box": {
+      "total": 34,
+      "success": 25,
+      "failure": 9,
+      "success_rate": 0.7352941176470589
+    }
+  },
+  "args": {
+    "zmq_addr": "tcp://localhost:5562",
+    "scene_dir": "assets/nlos_object",
+    "init_json": "dataset_sim/random_init_positions_checked.json",
+    "split": "val",
+    "output_root": "/home/huayiming/data/radarvla/eval",
+    "output_name": "ablation_full_injection_fixed",
+    "overwrite_output": true,
+    "max_steps": 4000,
+    "control_hz": 10,
+    "physics_hz": 500,
+    "task_prefixes": "",
+    "model_name": "ablation_full_injection_fixed",
+    "sar_noise": false,
+    "sar_noise_gaussian_std": 6.0,
+    "sar_noise_speckle_std": 0.15,
+    "sar_noise_clutter_prob": 0.0015,
+    "sar_noise_seed": null,
+    "enable_mujoco_viewer": false,
+    "display_sar_img": false,
+    "save_video": false,
+    "max_records": 0
+  },
+  "created_at": "2026-05-15T15:14:36"
+}

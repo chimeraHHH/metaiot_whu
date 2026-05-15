@@ -1,0 +1,37 @@
+{
+  "run_id": "lab_codex_radar_vla_nlos_ablation_fixed_2026-05-15",
+  "workspace": "/home/huayiming/Workspace/lab_codex",
+  "data_root": "/home/huayiming/data/radarvla",
+  "split": "val",
+  "total_episodes_per_model": 136,
+  "models": [
+    {
+      "label": "Radar replaces/as camera",
+      "name": "ablation_radar_as_camera",
+      "checkpoint": "/home/huayiming/data/radarvla/fine_tune_model/ablation_radar_as_camera/checkpoints/040000/pretrained_model",
+      "summary_json": "/home/huayiming/data/radarvla/eval/ablation_radar_as_camera/val/summary.json",
+      "success": 70,
+      "total": 136,
+      "success_rate": 0.5147058823529411
+    },
+    {
+      "label": "Full-layer injection",
+      "name": "ablation_full_injection_fixed",
+      "checkpoint": "/home/huayiming/data/radarvla/experiment_results/ablation_full_injection_fixed/final/radar_checkpoint.pt",
+      "summary_json": "/home/huayiming/data/radarvla/eval/ablation_full_injection_fixed/val/summary.json",
+      "success": 103,
+      "total": 136,
+      "success_rate": 0.7573529411764706
+    },
+    {
+      "label": "Selective injection (Ours)",
+      "name": "ablation_selective_injection_fixed",
+      "checkpoint": "/home/huayiming/data/radarvla/experiment_results/ablation_selective_injection_fixed/final/radar_checkpoint.pt",
+      "summary_json": "/home/huayiming/data/radarvla/eval/ablation_selective_injection_fixed/val/summary.json",
+      "success": 78,
+      "total": 136,
+      "success_rate": 0.5735294117647058
+    }
+  ],
+  "invalidated_previous_results": "The earlier 0/136 full/selective injection results were invalid because the first injection training script kept the 6-DOF base config, silently excluded the gripper dimension from loss, and bypassed the LeRobot normalizer while evaluation used normalized I/O."
+}

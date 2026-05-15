@@ -1,0 +1,62 @@
+{
+  "output_dir": "/home/huayiming/data/radarvla/eval/ablation_radar_as_camera/val",
+  "model_name": "ablation_radar_as_camera",
+  "init_json": "/home/huayiming/Workspace/lab_codex/Radar_VLA_Simulation/dataset_sim/random_init_positions_checked.json",
+  "split": "val",
+  "num_tasks": 4,
+  "split_records": 34,
+  "total_episodes": 136,
+  "total_success": 70,
+  "total_failure": 66,
+  "success_rate": 0.5147058823529411,
+  "per_task": {
+    "pick_up_box_contained_objects_inside_green_baseball": {
+      "total": 34,
+      "success": 15,
+      "failure": 19,
+      "success_rate": 0.4411764705882353
+    },
+    "pick_up_box_contained_objects_inside_green_gelatin_box": {
+      "total": 34,
+      "success": 20,
+      "failure": 14,
+      "success_rate": 0.5882352941176471
+    },
+    "pick_up_box_contained_objects_inside_white_baseball": {
+      "total": 34,
+      "success": 15,
+      "failure": 19,
+      "success_rate": 0.4411764705882353
+    },
+    "pick_up_box_contained_objects_inside_white_gelatin_box": {
+      "total": 34,
+      "success": 20,
+      "failure": 14,
+      "success_rate": 0.5882352941176471
+    }
+  },
+  "args": {
+    "zmq_addr": "tcp://localhost:5561",
+    "scene_dir": "assets/nlos_object",
+    "init_json": "dataset_sim/random_init_positions_checked.json",
+    "split": "val",
+    "output_root": "/home/huayiming/data/radarvla/eval",
+    "output_name": "ablation_radar_as_camera",
+    "overwrite_output": true,
+    "max_steps": 4000,
+    "control_hz": 10,
+    "physics_hz": 500,
+    "task_prefixes": "",
+    "model_name": "ablation_radar_as_camera",
+    "sar_noise": false,
+    "sar_noise_gaussian_std": 6.0,
+    "sar_noise_speckle_std": 0.15,
+    "sar_noise_clutter_prob": 0.0015,
+    "sar_noise_seed": null,
+    "enable_mujoco_viewer": false,
+    "display_sar_img": false,
+    "save_video": false,
+    "max_records": 0
+  },
+  "created_at": "2026-05-15T15:08:16"
+}

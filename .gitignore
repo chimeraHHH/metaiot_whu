@@ -1,0 +1,31 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local environments
+.venv/
+venv/
+env/
+
+# LaTeX build products
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Large experiment artifacts intentionally excluded from this public repo
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+dataset/
+datasets/
+fine_tune_dataset/
+fine_tune_model/
+videos/
+wandb/
+
